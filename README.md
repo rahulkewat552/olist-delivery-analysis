@@ -7,7 +7,7 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 **Findings (96,470 delivered orders):**
 - Late orders average 2.26 stars vs 4.28 for on-time orders.
 - Orders 8+ days late average 1.69 stars.
-- São Paulo and Rio de Janeiro hold about half of late orders.
+- Rio de Janeiro's late-delivery rate is 12.1%, against 6.8% overall (Sso Paulo: 4.5%).
 
 **Recommendation:** start with carrier delays in Rio de Janeiro, then peak-period capacity and seller dispatch.
 
